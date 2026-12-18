@@ -140,13 +140,16 @@ function Index() {
           <div className="story-intro">
             <h2 id="story-title">Thirty-one years.<br /><em>One very own</em> kind of forever.</h2>
             <p>
-              Vanda began her story 31 years before Adhiraj began his. Then,
-              somewhere beyond the numbers, their paths became a shared page.
+              At 18, Adhiraj is Vanda’s English student; she is 49. They say
+              they used to flirt in the classroom. That beginning carries a
+              31-year age gap and a teacher-student dynamic—part of their
+              story, and something that deserves honesty, care, and clear
+              boundaries.
             </p>
             <p>
-              Not a story that needs explaining. Not a feeling that needs to
-              fit a template. Just two people making something tender, brave,
-              and entirely their own.
+              Numbers can describe their difference, but not the whole of
+              their connection. Any love story is healthiest when both people
+              can choose freely, with mutual respect and boundaries.
             </p>
             <a className="text-link text-link--wine" href="#moments">
               A few pages from their album <span aria-hidden="true">→</span>
