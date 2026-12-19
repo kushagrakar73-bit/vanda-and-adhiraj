@@ -1,9 +1,9 @@
 import { useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
-import eveningPhoto from "../assets/adhiraj-vanda-evening.jpeg.asset.json";
-import portraitPhoto from "../assets/adhiraj-vanda-portrait.jpeg.asset.json";
-import celebrationPhoto from "../assets/vanda-celebration.jpeg.asset.json";
-import roadsidePhoto from "../assets/adhiraj-roadside.jpeg.asset.json";
+import eveningPhoto from "../assets/adhiraj-vanda-evening.jpeg";
+import portraitPhoto from "../assets/adhiraj-vanda-portrait.jpeg";
+import celebrationPhoto from "../assets/vanda-celebration.jpeg";
+import roadsidePhoto from "../assets/adhiraj-roadside.jpeg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -29,21 +29,27 @@ export const Route = createFileRoute("/")({
 
 const moments = [
   {
-    image: eveningPhoto.url,
+    image: eveningPhoto,
+    width: 1280,
+    height: 963,
     alt: "Adhiraj and Vanda together beneath the lights at an evening celebration",
     title: "A night in their own light",
     note: "Two people, one lovely frame",
     className: "moment-card--wide",
   },
   {
-    image: celebrationPhoto.url,
+    image: celebrationPhoto,
+    width: 731,
+    height: 1600,
     alt: "A joyful celebration filled with balloons and laughter",
     title: "Joy, caught mid-laugh",
     note: "The happiest kind of color",
     className: "moment-card--celebration",
   },
   {
-    image: roadsidePhoto.url,
+    image: roadsidePhoto,
+    width: 1280,
+    height: 963,
     alt: "Adhiraj pausing beside a classic motorcycle",
     title: "A little room for adventure",
     note: "His chapter, still unfolding",
@@ -112,10 +118,12 @@ function Index() {
           <div className="hero-photo-frame">
             <img
               className="hero-photo"
-              src={portraitPhoto.url}
+              src={portraitPhoto}
               alt="Adhiraj and Vanda smiling together at an evening celebration"
               fetchPriority="high"
               decoding="async"
+              width={963}
+              height={1280}
             />
             <span className="hero-photo-frame__caption">one of their lovely chapters</span>
           </div>
@@ -198,6 +206,8 @@ function Index() {
                   alt={moment.alt}
                   loading="lazy"
                   decoding="async"
+                  width={moment.width}
+                  height={moment.height}
                 />
                 <span className="moment-card__index">0{index + 1}</span>
               </div>
